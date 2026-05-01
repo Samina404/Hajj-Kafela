@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>হজ্ব কাফেলা - আপনার বিশ্বস্ত হজ্ব ও ওমরাহ সঙ্গী</title>
+    <meta name="description" content="বাংলাদেশের বিশ্বস্ত হজ্ব ও ওমরাহ ট্রাভেল এজেন্সি। নিরাপদ এবং আরামদায়ক পবিত্র ভ্রমণের নিশ্চয়তা।">
+    
+    <!-- Google Fonts: Hind Siliguri for Bengali -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (via CDN for simplicity) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', 'sans-serif'],
+                    },
+                    colors: {
+                        'islamic-green': '#125B39',
+                        'islamic-gold': '#D4AF37',
+                        'light-green': '#E8F5E9',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Top Notice Banner -->
+    <div class="bg-islamic-green text-white py-2 text-sm shadow-md relative z-[60]">
+        <div class="container-fluid px-4 md:px-8 flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-3 overflow-hidden w-full flex-1">
+                <span class="bg-islamic-gold text-gray-900 px-2 py-0.5 rounded font-bold text-xs uppercase whitespace-nowrap shrink-0">খবর</span>
+                <marquee class="text-gray-100 font-medium w-full" scrollamount="5">হজ্ব ২০২৬ এর প্রাক-নিবন্ধন চলছে! সীমিত আসন খালি আছে, আজই আপনার আসন নিশ্চিত করুন।</marquee>
+            </div>
+            <div class="flex items-center gap-4 text-sm font-medium whitespace-nowrap shrink-0">
+                <a href="tel:+8801234567890" class="hover:text-islamic-gold transition-colors"><i class="fa-solid fa-phone mr-1"></i> +৮৮০ ১২৩৪ ৫৬৭ ৮৯০</a>
+                <div class="hidden sm:block w-px h-4 bg-white/30"></div>
+                <div class="hidden sm:flex gap-3">
+                    <a href="#" class="hover:text-islamic-gold transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-islamic-gold transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm py-3 transition-all duration-300 z-50" id="mainNav">
+        <div class="container-fluid px-4 md:px-8">
+            <a class="navbar-brand text-2xl font-bold text-islamic-green flex items-center gap-2" href="#">
+                <i class="fa-solid fa-kaaba text-islamic-gold"></i>
+                হজ্ব কাফেলা
+            </a>
+            <button class="navbar-toggler border-0 focus:ring-2 focus:ring-islamic-green" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto gap-2 lg:gap-4 items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-700 hover:text-islamic-green font-medium transition-colors" href="#home">হোম</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-700 hover:text-islamic-green font-medium transition-colors" href="#about">আমাদের সম্পর্কে</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-700 hover:text-islamic-green font-medium transition-colors" href="#packages">ওমরাহ প্যাকেজ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-700 hover:text-islamic-green font-medium transition-colors" href="#packages">হজ্ব প্যাকেজ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-700 hover:text-islamic-green font-medium transition-colors" href="#services">সেবা সমূহ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray-700 hover:text-islamic-green font-medium transition-colors" href="#gallery">গ্যালারি</a>
+                    </li>
+                </ul>
+                <div class="mt-0 lg:mt-0 flex-shrink-0">
+                    <a class="px-6 py-2.5 bg-islamic-gold text-gray-900 font-bold rounded-full hover:bg-yellow-500 transition-colors shadow-md inline-block" href="booking.html">বুকিং করুন</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Hero Background Image -->
+        <div class="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat" style="background-image: url('kaba-sharif-hd.jpg');">
+            <div class="absolute inset-0 bg-black/60"></div>
+        </div>
+        
+        <div class="container relative z-10 text-center px-4 pt-20">
+            <span class="text-islamic-gold text-lg md:text-xl font-medium tracking-wider uppercase mb-2 block animate-fade-in-up">বিসমিল্লাহির রাহমানির রাহিম</span>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight animate-fade-in-up animation-delay-100">
+                আপনার পবিত্র হজ্ব ও <br>ওমরাহ ভ্রমণ হোক নিশ্চিন্ত
+            </h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto animate-fade-in-up animation-delay-200">
+                আমরা দিচ্ছি সঠিক দিকনির্দেশনা এবং উন্নত সেবার প্রতিশ্রুতি। আপনার আধ্যাত্মিক যাত্রাকে সুন্দর ও নির্বিঘ্ন করাই আমাদের লক্ষ্য।
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up animation-delay-300">
+                <a href="#packages" class="px-8 py-4 bg-islamic-green text-white rounded-full font-semibold text-lg hover:bg-green-800 hover:-translate-y-1 transition-all duration-300 shadow-lg shadow-green-900/50">
+                    প্যাকেজ দেখুন
+                </a>
+                <a href="#contact" class="px-8 py-4 bg-white text-islamic-green rounded-full font-semibold text-lg hover:bg-gray-100 hover:-translate-y-1 transition-all duration-300 shadow-lg">
+                    পরামর্শ নিন
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 relative">
+                    <img src="https://th.bing.com/th/id/R.b0adb7dbc14b8ec92a48eec3524fb003?rik=wAcpbIUilUYOyQ&riu=http%3a%2f%2f1.bp.blogspot.com%2f-lYEQ8pvdxOo%2fUORNJsnFU7I%2fAAAAAAAAAR0%2fSGQ6YbrvGk4%2fs1600%2fMasjid%2bNabawi%2bMadina%2b(9).jpg&ehk=bOCbt0R0MUcOXI%2bAe7WD%2f4bQHhXgNOEqQKOhJv9ecYo%3d&risl=&pid=ImgRaw&r=0" alt="Madinah Mosque" class="rounded-2xl shadow-2xl w-full h-auto object-cover border-4 border-white">
+                    <div class="absolute -bottom-6 -right-6 bg-islamic-green text-white p-6 rounded-2xl shadow-xl hidden md:block">
+                        <h4 class="text-3xl font-bold mb-1">১৫+</h4>
+                        <p class="text-sm opacity-90">বছরের অভিজ্ঞতা</p>
+                    </div>
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">আমাদের সম্পর্কে</h2>
+                    <div class="w-20 h-1 bg-islamic-gold mb-6"></div>
+                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                        হজ্ব কাফেলা বাংলাদেশের অন্যতম বিশ্বস্ত হজ্ব ও ওমরাহ এজেন্সি। বিগত ১৫ বছর ধরে আমরা অত্যন্ত সুনাম ও বিশ্বস্ততার সাথে হাজীদের সেবা প্রদান করে আসছি। 
+                    </p>
+                    <p class="text-gray-600 mb-8 text-lg leading-relaxed">
+                        আমাদের অভিজ্ঞ টিম আপনার মক্কা ও মদিনায় অবস্থান, যাতায়াত, এবং পবিত্র স্থান সমূহ পরিদর্শনের সার্বিক ব্যবস্থাপনা অত্যন্ত যত্ন সহকারে করে থাকে।
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-gray-700 font-medium">
+                            <i class="fa-solid fa-check-circle text-islamic-gold text-xl"></i> বাংলাদেশ ধর্ম মন্ত্রণালয় অনুমোদিত
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700 font-medium">
+                            <i class="fa-solid fa-check-circle text-islamic-gold text-xl"></i> অভিজ্ঞ মুয়াল্লিম দ্বারা পরিচালিত
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700 font-medium">
+                            <i class="fa-solid fa-check-circle text-islamic-gold text-xl"></i> উন্নতমানের হোটেল ও ট্রান্সপোর্ট
+                        </li>
+                    </ul>
+                    
+                    <a href="#contact" class="text-islamic-green font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+                        আরও জানুন <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section (Using Bootstrap Cards + Tailwind) -->
+    <section id="packages" class="py-20 bg-light-green">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">আমাদের প্যাকেজ সমূহ</h2>
+                <div class="w-24 h-1 bg-islamic-gold mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">আপনার সামর্থ্য এবং চাহিদার উপর ভিত্তি করে আমরা নিয়ে এসেছি বিভিন্ন ক্যাটাগরির হজ্ব ও ওমরাহ প্যাকেজ।</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Package 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-lg hover:-translate-y-2 transition-all duration-300 rounded-2xl overflow-hidden group">
+                        <div class="relative">
+                            <img src="https://i.pinimg.com/originals/1b/5a/d7/1b5ad725288fa9f7df506e6725556e9e.jpg" class="card-img-top h-80 object-cover transition-transform duration-500 group-hover:scale-110" alt="Economy Package">
+                            <div class="absolute top-4 right-4 bg-islamic-gold text-gray-900 px-3 py-1 rounded-full text-sm font-bold shadow-md">১৪ দিন</div>
+                        </div>
+                        <div class="card-body p-6 bg-white z-10 relative">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-2">ওমরাহ ইকোনমি প্যাকেজ</h3>
+                            <p class="text-islamic-green font-bold text-xl mb-4">৳ ১,৪৫,০০০ <span class="text-sm text-gray-500 font-normal">/ জন</span></p>
+                            <ul class="text-gray-600 space-y-2 mb-6">
+                                <li><i class="fa-solid fa-plane text-gray-400 w-5"></i> রিটার্ন এয়ার টিকেট</li>
+                                <li><i class="fa-solid fa-hotel text-gray-400 w-5"></i> মক্কা ও মদিনায় ৩-স্টার হোটেল</li>
+                                <li><i class="fa-solid fa-bus text-gray-400 w-5"></i> এসি বাস যাতায়াত</li>
+                                <li><i class="fa-solid fa-mosque text-gray-400 w-5"></i> ঐতিহাসিক স্থান দর্শন</li>
+                            </ul>
+                            <a href="booking.html" class="btn btn-outline-success w-100 rounded-full py-2 border-islamic-green text-islamic-green hover:bg-islamic-green hover:text-white transition-colors">বুকিং করুন</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Package 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-xl hover:-translate-y-2 transition-all duration-300 rounded-2xl overflow-hidden group relative transform scale-105 z-10">
+                        <div class="absolute top-0 left-0 w-full bg-islamic-green text-center text-white py-1 text-sm font-semibold z-20">সর্বাধিক বিক্রিত</div>
+                        <div class="relative mt-7">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.TNFFrDkdczWYeb6dMn-0FgHaJ4?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top h-80 object-cover transition-transform duration-500 group-hover:scale-110" alt="Premium Package">
+                            <div class="absolute top-4 right-4 bg-islamic-gold text-gray-900 px-3 py-1 rounded-full text-sm font-bold shadow-md">১৪ দিন</div>
+                        </div>
+                        <div class="card-body p-6 bg-white z-10 relative">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-2">ওমরাহ প্রিমিয়াম প্যাকেজ</h3>
+                            <p class="text-islamic-green font-bold text-xl mb-4">৳ ১,৭৫,০০০ <span class="text-sm text-gray-500 font-normal">/ জন</span></p>
+                            <ul class="text-gray-600 space-y-2 mb-6">
+                                <li><i class="fa-solid fa-plane text-gray-400 w-5"></i> ডাইরেক্ট ফ্লাইট (সাউদিয়া/বিমান)</li>
+                                <li><i class="fa-solid fa-hotel text-gray-400 w-5"></i> হারাম শরীফের সন্নিকটে ৪-স্টার হোটেল</li>
+                                <li><i class="fa-solid fa-bus text-gray-400 w-5"></i> ভিআইপি ট্রান্সপোর্ট</li>
+                                <li><i class="fa-solid fa-utensils text-gray-400 w-5"></i> তিন বেলা বুফে খাবার</li>
+                            </ul>
+                            <a href="booking.html" class="btn w-100 rounded-full py-2 bg-islamic-green text-white hover:bg-green-800 transition-colors shadow-md">বুকিং করুন</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Package 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-lg hover:-translate-y-2 transition-all duration-300 rounded-2xl overflow-hidden group">
+                        <div class="relative">
+                            <img src="https://makkah-madinah.accor.com/wp-content/uploads/2024/05/Makkah-Clock-Royal-Tower-A-Fairmont-Hotel-5.jpg" class="card-img-top h-80 object-cover  transition-transform duration-500 group-hover:scale-110" alt="Hajj Package">
+                            <div class="absolute top-4 right-4 bg-islamic-gold text-gray-900 px-3 py-1 rounded-full text-sm font-bold shadow-md">৪০ দিন</div>
+                        </div>
+                        <div class="card-body p-6 bg-white z-10 relative">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-2">হজ্ব প্যাকেজ ২০২৬</h3>
+                            <p class="text-islamic-green font-bold text-xl mb-4">৳ ৬,৫০,০০০ <span class="text-sm text-gray-500 font-normal">থেকে শুরু</span></p>
+                            <ul class="text-gray-600 space-y-2 mb-6">
+                                <li><i class="fa-solid fa-plane text-gray-400 w-5"></i> রিটার্ন এয়ার টিকেট</li>
+                                <li><i class="fa-solid fa-hotel text-gray-400 w-5"></i> মক্কা ও মদিনায় আরামদায়ক অবস্থান</li>
+                                <li><i class="fa-solid fa-campground text-gray-400 w-5"></i> মিনা ও আরাফাতে উন্নত তাঁবু</li>
+                                <li><i class="fa-solid fa-user-tie text-gray-400 w-5"></i> সার্বক্ষণিক অভিজ্ঞ গাইড</li>
+                            </ul>
+                            <a href="booking.html" class="btn btn-outline-success w-100 rounded-full py-2 border-islamic-green text-islamic-green hover:bg-islamic-green hover:text-white transition-colors">বিস্তারিত জানুন</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accordion Section for FAQs (Using Bootstrap) -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">সাধারণ জিজ্ঞাসা (FAQ)</h2>
+                <div class="w-24 h-1 bg-islamic-gold mx-auto"></div>
+            </div>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item border-0 border-b mb-3 pb-2">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-white text-gray-800 font-semibold text-lg focus:ring-0 focus:bg-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                                প্যাকেজের সাথে কি খাবার অন্তর্ভুক্ত থাকে?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-gray-600">
+                                হ্যাঁ, আমাদের প্রিমিয়াম এবং ভিআইপি প্যাকেজগুলোতে ৩ বেলা বুফে খাবারের ব্যবস্থা থাকে। ইকোনমি প্যাকেজে খাবার অন্তর্ভুক্ত থাকে না, তবে নির্দিষ্ট ফি দিয়ে যোগ করা যায়।
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item border-0 border-b mb-3 pb-2">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-white text-gray-800 font-semibold text-lg focus:ring-0 focus:bg-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                                ভিসা প্রসেসিং হতে কত দিন সময় লাগে?
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-gray-600">
+                                সাধারণত ওমরাহ ভিসার জন্য পাসপোর্ট ও প্রয়োজনীয় ডকুমেন্টস জমা দেওয়ার পর ৫-৭ কর্মদিবস সময় লাগে।
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item border-0 border-b mb-3 pb-2">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed bg-white text-gray-800 font-semibold text-lg focus:ring-0 focus:bg-white shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+                                মহিলা যাত্রীদের জন্য কি আলাদা ব্যবস্থা আছে?
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-gray-600">
+                                অবশ্যই। মাহরাম ছাড়া মহিলাদের ওমরাহ পালনের ক্ষেত্রে নতুন সাউদি নিয়ম অনুযায়ী আমরা গ্রুপ ভিত্তিক নিরাপদ ব্যবস্থা করে থাকি।
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Branding -->
+                <div>
+                    <a class="text-2xl font-bold text-white flex items-center gap-2 mb-6" href="#">
+                        <i class="fa-solid fa-kaaba text-islamic-gold"></i>
+                        হজ্ব কাফেলা
+                    </a>
+                    <p class="text-gray-400 mb-6">আপনার আধ্যাত্মিক যাত্রার বিশ্বস্ত সঙ্গী। আমরা নিশ্চিত করি আপনার পবিত্র ভ্রমণের সর্বোত্তম সেবা।</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-300 hover:bg-islamic-green hover:text-white transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-300 hover:bg-islamic-green hover:text-white transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-300 hover:bg-islamic-green hover:text-white transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-white border-b border-gray-700 pb-2 inline-block">গুরুত্বপূর্ণ লিংক</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-islamic-gold transition-colors"><i class="fa-solid fa-angle-right text-sm mr-2"></i> হোম</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-islamic-gold transition-colors"><i class="fa-solid fa-angle-right text-sm mr-2"></i> আমাদের সম্পর্কে</a></li>
+                        <li><a href="#packages" class="text-gray-400 hover:text-islamic-gold transition-colors"><i class="fa-solid fa-angle-right text-sm mr-2"></i> প্যাকেজ সমূহ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-islamic-gold transition-colors"><i class="fa-solid fa-angle-right text-sm mr-2"></i> গ্যালারি</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-white border-b border-gray-700 pb-2 inline-block">যোগাযোগ</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3 text-gray-400">
+                            <i class="fa-solid fa-location-dot mt-1 text-islamic-gold"></i>
+                            <span>মতিঝিল বাণিজ্যিক এলাকা, ঢাকা-১০০০, বাংলাদেশ</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-gray-400">
+                            <i class="fa-solid fa-phone mt-1 text-islamic-gold"></i>
+                            <div>
+                                <a href="tel:+8801234567890" class="hover:text-white block">+৮৮০ ১২৩৪ ৫৬৭ ৮৯০</a>
+                                <a href="tel:+8809876543210" class="hover:text-white block">+৮৮০ ৯৮৭৬ ৫৪৩ ২১০</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3 text-gray-400">
+                            <i class="fa-solid fa-envelope mt-1 text-islamic-gold"></i>
+                            <a href="mailto:info@hajjkafela.com" class="hover:text-white">info@hajjkafela.com</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-white border-b border-gray-700 pb-2 inline-block">নিউজলেটার</h4>
+                    <p class="text-gray-400 mb-4">আমাদের নতুন প্যাকেজ ও অফার সম্পর্কে জানতে সাবস্ক্রাইব করুন।</p>
+                    <form class="flex flex-col gap-3">
+                        <input type="email" placeholder="আপনার ইমেইল" class="px-4 py-2 bg-gray-800 border border-gray-700 rounded-md focus:outline-none focus:border-islamic-gold text-white placeholder-gray-500">
+                        <button type="submit" class="px-4 py-2 bg-islamic-gold text-gray-900 font-bold rounded-md hover:bg-yellow-500 transition-colors">সাবস্ক্রাইব</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-between items-center gap-4">
+                <p>&copy; ২০২৬ হজ্ব কাফেলা। সর্বস্বত্ব সংরক্ষিত।</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-white transition-colors">শর্তাবলী</a>
+                    <a href="#" class="hover:text-white transition-colors">গোপনীয়তা নীতি</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
